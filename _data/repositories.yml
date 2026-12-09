@@ -1,11 +1,26 @@
-github_users:
-  - VarunUllanat
+# Repositories shown on /repositories/. Stars, forks and language live in
+# _data/repo_stats.yml and are refreshed with `python3 bin/github_sync.py`.
+# paper: bib key in _bibliography/papers.bib (optional); blurb overrides the GitHub description.
 
-repo_description_lines_max: 2
+github_user: VarunUllanat
 
 github_repos:
-  - VarunUllanat/abpoolrank
-  - VarunUllanat/mint
-  - isblab/disobind
-  - isblab/prism
-  - Dana-Farber-AIOS/pathml
+  - repo: VarunUllanat/abpoolrank
+    paper: ullanat2026breadth
+    paper_label: Breadth over Depth · bioRxiv 2026
+    role: Author
+  - repo: VarunUllanat/mint
+    paper: ullanat2026learning
+    paper_label: Learning the language of PPIs · Nat. Commun. 2026
+    role: Author
+  - repo: isblab/disobind
+    paper: majila2026disobind
+    paper_label: Disobind · Cell Systems 2026
+    role: Co-author
+    blurb: Sequence-based, partner-dependent contact map and interface residue predictor for intrinsically disordered regions.
+  - repo: isblab/prism
+    paper: ullanat2022prism
+    paper_label: PrISM · Bioinformatics 2022
+    role: Author
+  - repo: Dana-Farber-AIOS/pathml
+    role: Contributor

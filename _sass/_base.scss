@@ -1455,3 +1455,105 @@ html[data-theme="dark"] .publications .phd-highlight {
   color: var(--global-theme-color);
   margin-bottom: 0.15rem;
 }
+
+// Repository cards (rendered from _data, no third-party image services)
+.repo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+a.repo-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.5rem;
+  padding: 1rem 1.1rem;
+  background: var(--global-card-bg-color);
+  color: var(--global-text-color);
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+
+  &:hover {
+    text-decoration: none;
+    border-color: var(--global-theme-color);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+
+  &.repo-card-phd {
+    border-left: 4px solid var(--global-theme-color);
+  }
+
+  .repo-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.35rem;
+    font-size: 1rem;
+
+    .repo-owner {
+      color: var(--global-text-color-light);
+    }
+
+    .repo-title {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      line-height: 1.25;
+
+      .repo-owner {
+        font-size: 0.75rem;
+      }
+    }
+
+    .repo-name {
+      font-weight: 600;
+      color: var(--global-theme-color);
+    }
+
+    .repo-role {
+      flex-shrink: 0;
+    }
+
+    .repo-role {
+      margin-left: auto;
+      font-size: 0.7rem;
+      padding: 0.05rem 0.5rem;
+      border-radius: 999px;
+      border: 1px solid var(--global-divider-color);
+      color: var(--global-text-color-light);
+    }
+  }
+
+  .repo-desc {
+    flex: 1;
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: var(--global-text-color-light);
+    margin: 0.5rem 0 0.75rem;
+  }
+
+  .repo-foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+    font-size: 0.78rem;
+    color: var(--global-text-color-light);
+
+    .repo-lang-dot {
+      display: inline-block;
+      width: 0.65rem;
+      height: 0.65rem;
+      border-radius: 50%;
+      background: #3572a5; // Python
+      margin-right: 0.3rem;
+      vertical-align: -1px;
+    }
+
+    .repo-paper {
+      flex-basis: 100%;
+      color: var(--global-theme-color);
+    }
+  }
+}
