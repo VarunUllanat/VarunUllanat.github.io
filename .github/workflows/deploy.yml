@@ -84,6 +84,12 @@ jobs:
           valueFile: "_config.yml"
           propertyPath: "giscus.repo"
           value: ${{ github.repository }}
+      - name: Install ImageMagick 🖼️
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q imagemagick
+          # jekyll-imagemagick calls `convert`; ImageMagick 7 only ships `magick`
+          command -v convert || sudo ln -s "$(command -v magick)" /usr/local/bin/convert
+          convert -version
       - name: Install and Build 🔧
         run: |
           pip3 install --upgrade nbconvert

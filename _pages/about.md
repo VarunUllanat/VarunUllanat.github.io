@@ -18,7 +18,7 @@ social: true # includes social icons at the bottom of the page
 
 I am a PhD student in Electrical Engineering & Computer Science at **MIT** (since Fall 2025), advised by [Bonnie Berger](https://labberger.github.io/). I build machine learning methods for **protein structure and protein–protein interactions**, with a recent focus on antibody–antigen complexes.
 
-Before the PhD, I was an AI/ML Engineer in [Informatics & Analytics at Dana-Farber Cancer Institute](https://informatics-analytics.dfci.harvard.edu), where I built and deployed models for clinical research. I was also a research assistant in the [Berger lab](https://labberger.github.io/) at MIT, where I worked on the protein language model [MINT](https://github.com/VarunUllanat/mint), and with [Marinka Zitnik](https://zitniklab.hms.harvard.edu) at Harvard. I hold an M.S. in Biomedical Informatics from [Harvard Medical School](https://dbmi.hms.harvard.edu) and a B.Tech in Biotechnology from [RVCE](https://www.rvce.edu.in), India.
+Before the PhD, I was an AI/ML Engineer in [Informatics & Analytics at Dana-Farber Cancer Institute](https://informatics-analytics.dfci.harvard.edu), where I built and deployed models for clinical research. I was also a research assistant in the [Berger lab](https://labberger.github.io/) at MIT, where I started the protein language model [MINT](https://github.com/VarunUllanat/mint), and with [Marinka Zitnik](https://zitniklab.hms.harvard.edu) at Harvard. I hold an M.S. in Biomedical Informatics from [Harvard Medical School](https://dbmi.hms.harvard.edu) and a B.Tech in Biotechnology from [RVCE](https://www.rvce.edu.in), India.
 
 </div>
 
@@ -50,6 +50,22 @@ Before the PhD, I was an AI/ML Engineer in [Informatics & Analytics at Dana-Farb
     <a href="http://biorxiv.org/lookup/doi/10.64898/2026.11.17.767212">bioRxiv</a>
     <a href="https://github.com/VarunUllanat/abpoolrank">code</a>
     <a href="https://varunullanat.github.io/publications/#ullanat2026breadth">abstract</a>
+  </div>
+</div>
+
+<div class="featured-work">
+  <div class="fw-meta">Nature Communications · 2026</div>
+  <div class="fw-title">Learning the language of protein-protein interactions</div>
+  <div class="fw-authors"><em>Varun Ullanat</em>, Bowen Jing, Samuel Sledzieski, Bonnie Berger</div>
+  <div class="fw-summary">
+    Protein language models are good at describing single proteins but have no built-in way to represent how proteins interact.
+    <strong>MINT</strong> (Multimeric INteraction Transformer) is a protein language model that takes a <em>set</em> of interacting sequences as input. It is trained without labels on a large curated set of interactions from STRING.
+    It beats existing protein language models on binding-affinity and mutational-effect prediction, and it outperforms specialized models on antibody–antigen and TCR–epitope tasks.
+  </div>
+  <div class="fw-links">
+    <a href="https://www.nature.com/articles/s41467-025-67971-3">paper</a>
+    <a href="https://github.com/VarunUllanat/mint">code</a>
+    <a href="https://varunullanat.github.io/publications/#ullanat2026learning">abstract</a>
   </div>
 </div>
 
