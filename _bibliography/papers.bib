@@ -1,43 +1,150 @@
 ---
 ---
 
-@inproceedings{ullanat2020variational,
-  title={Variational autoencoder as a generative tool to produce de-novo lead compounds for biological targets},
-  author={Ullanat, Varun},
-  booktitle={2020 14th international conference on innovations in information Technology (IIT)},
-  pages={102--107},
-  year={2020},
-  organization={IEEE}
+% Source of truth: Google Scholar profile SD_rCY8AAAAJ (synced with bin/scholar_sync.py).
+% Custom fields:
+%   phd={true}       -> first-author work started during the PhD (Fall 2025+); highlighted site-wide
+%   selected={true}  -> shown in "selected publications" on the home page
+%   google_scholar_id -> Scholar citation id, used for the live citation badge
+
+% ---------------------------------------------------------------- 2026
+
+@article{ullanat2026breadth,
+  title={Breadth over Depth: Predictor-Agnostic Consensus for Improved Antibody--Antigen Structure Prediction},
+  author={Ullanat, Varun and Gupta, Abhinav and Li, Ruijiang and Amengual-Rigo, Pep and Furtmann, Norbert and Bryson, Bryan and Berger, Bonnie},
+  journal={bioRxiv},
+  year={2026},
+  month={nov},
+  doi={10.64898/2026.11.17.767212},
+  html={http://biorxiv.org/lookup/doi/10.64898/2026.11.17.767212},
+  code={https://github.com/VarunUllanat/abpoolrank},
+  abbr={bioRxiv},
+  phd={true},
+  selected={true},
+  google_scholar_id={4DMP91E08xMC},
+  abstract={Antibody–antigen structure prediction commonly relies on sampling a single co-folding predictor deeply and selecting its highest-confidence output using model-specific confidence scores. We introduce AbPoolRank, a predictor-agnostic structural selector that ranks mixed pools using cross-pose agreement, within-source reproducibility and interface geometry, without native confidence, predictor identities or predictor-specific parameters. On 103 cluster-disjoint, post-2021 antibody–antigen complexes from SAbDab2, three structures each from Boltz-2, Promera, Protenix-v2, ESMFold2-Fast and OpenDDE form a 15-structure pool that reaches 58.0% medium-or-better Success@1 (DockQ ≥ 0.49), exceeding confidence-based selection from every individual predictor sampled 100 times (26–52%). AbPoolRank trained without one predictor lost at most 3.0 percentage points, and the frozen model accepted full MSA-conditioned ESMFold2, a sixth predictor absent from method development, without retraining or loss of accuracy. Diversification also improved the accuracy–compute frontier, with the 15-structure pool using 1.8-fold less aggregate GPU time than the most accurate single-predictor setting and 3.3-fold less than sampling that predictor 100 times. Together, these results show that shallow sampling across complementary co-folders, coupled with a confidence-free selector, provides an accurate and computationally efficient inference strategy for antibody–antigen structure prediction.}
 }
 
-@inproceedings{ullanat2021novel,
-  title={A Novel Residual 3-D Convolutional Network for Alzheimer's disease diagnosis based on raw MRI scans},
-  author={Ullanat, Varun and Balamurali, Vinay and Rao, Ananya},
-  booktitle={2020 IEEE-EMBS Conference on Biomedical Engineering and Sciences (IECBES)},
-  pages={82--87},
-  year={2021},
-  organization={IEEE}
+@article{ullanat2026learning,
+  title={Learning the language of protein-protein interactions},
+  author={Ullanat, Varun and Jing, Bowen and Sledzieski, Samuel and Berger, Bonnie},
+  journal={Nature Communications},
+  volume={17},
+  number={1},
+  pages={1199},
+  year={2026},
+  doi={10.1038/s41467-025-67971-3},
+  html={https://www.nature.com/articles/s41467-025-67971-3},
+  code={https://github.com/VarunUllanat/mint},
+  abbr={Nat. Commun.},
+  selected={true},
+  google_scholar_id={_FxGoFyzp5QC},
+  abstract={Protein Language Models (PLMs) trained on large databases of protein sequences have proven effective in modeling protein biology across a wide range of applications. However, while PLMs excel at capturing individual protein properties, they face challenges in natively representing protein-protein interactions (PPIs). Here, we introduce MINT, a PLM specifically designed to model sets of interacting proteins in a contextual and scalable manner. Using unsupervised training on a large curated PPI dataset derived from the STRING database, MINT outperforms existing PLMs in diverse tasks relating to protein-protein interactions, including binding affinity prediction and estimation of mutational effects. Beyond these core capabilities, it excels at modeling interactions in complex protein assemblies and surpasses specialized models in antibody-antigen modeling and T cell receptor-epitope binding prediction.}
 }
 
-@article{ullanat2022prism,
-  title={PrISM: precision for integrative structural models},
-  author={Ullanat, Varun and Kasukurthi, Nikhil and Viswanath, Shruthi},
-  journal={Bioinformatics},
-  volume={38},
-  number={15},
-  pages={3837--3839},
-  year={2022},
-  publisher={Oxford University Press}
+@article{majila2026disobind,
+  title={Disobind: A sequence-based, partner-dependent contact map and interface residue predictor for intrinsically disordered regions},
+  author={Majila, Kartik and Ullanat, Varun and Viswanath, Shruthi},
+  journal={Cell Systems},
+  volume={17},
+  number={1},
+  pages={101486},
+  year={2026},
+  doi={10.1016/j.cels.2025.101486},
+  code={https://github.com/isblab/disobind},
+  abbr={Cell Syst.},
+  selected={true},
+  google_scholar_id={M3ejUd6NZC8C}
 }
+
+% ---------------------------------------------------------------- 2025
+
+@article{omar2025multiplex,
+  title={Antibody-Based Multiplex Image Analysis: Standard Analytical Workflows and Artificial Intelligence Tools for Pathologists},
+  author={Omar, Mohamed and Fanelli, Giuseppe Nicolo' and Socciarelli, Fabio and Ullanat, Varun and Puchala, Sreekar Reddy and Wen, James and Chowdhury, Alex and Valencia, Itzel and Scatena, Cristian and Marchionni, Luigi and Umeton, Renato and Loda, Massimo},
+  journal={Laboratory Investigation},
+  volume={105},
+  number={10},
+  pages={104220},
+  year={2025},
+  doi={10.1016/j.labinv.2025.104220},
+  abbr={Lab. Invest.},
+  google_scholar_id={KlAtU1dfN6UC}
+}
+
+@article{wen2025redteaming,
+  title={Red Teaming for Generative AI, Report on a Copyright-Focused Exercise Completed in an Academic Medical Center},
+  author={Wen, James and Nalawade, Sahil and Liang, Zhiwei and Bielick, Catherine and Boston, Marisa Ferrara and Chowdhury, Alexander and Collin, Adele and De Angelis, Luigi and Ellen, Jacob and Frase, Heather and Gameiro, Rodrigo R. and Gutierrez, Juan Manuel and Kadam, Pooja and Keceli, Murat and Krishnamurthy, Srikanth and Kwok, Anne and Lu, Yanan Lance and Mattie, Heather and McCoy, Liam G. and Miller, Katherine and Morgan, Allison C. and Moerig, Marlene Louisa and Nguyen, Trang and Owen-Post, Alexander and Ruiz, Alex D. and Puchala, Sreekar Reddy and Samineni, Soujanya and Tohyama, Takeshi and Ullanat, Varun and Valenza, Carmine and Velez, Camilo and Wang, Pengcheng and Wuest, Anna and Zhou, Yuxiang and Zhu, Yingde and Johnson, Jason M. and Lenane, Naomi and Willcox, Jennifer and Vitiello, Francis J. and Celi, Leo Anthony G. and Umeton, Renato},
+  journal={arXiv preprint arXiv:2506.22523},
+  year={2025},
+  arxiv={2506.22523},
+  abbr={arXiv},
+  google_scholar_id={LkGwnXOMwfcC}
+}
+
+@article{huang2025multimodal,
+  title={Multimodal AI predicts clinical outcomes of drug combinations from preclinical data},
+  author={Huang, Yepeng and Su, Xiaorui and Ullanat, Varun and Moon, Intae and Liang, Ivy and Clegg, Lindsay and Olabode, Damilola and Johnson, Ruthie and Ho, Nicholas and Gibbs, Megan and Gusev, Alexander and John, Bino and Zitnik, Marinka},
+  journal={arXiv preprint arXiv:2503.02781},
+  year={2025},
+  arxiv={2503.02781},
+  abbr={arXiv},
+  google_scholar_id={ufrVoPGSRksC}
+}
+
+@article{ross2025intravitreal,
+  title={Intravitreal Antibiotics versus Early Vitrectomy Plus Intravitreal Antibiotics for Postinjection Endophthalmitis: An IRIS (Intelligent Research in Sight) Registry Analysis},
+  author={Ross, Connor J and Ghauri, Sophia and Gilbert, Joshua B and Hu, Daniel and Ullanat, Varun and Gong, Dan and Greenberg, Paul B and Eliott, Dean and Elze, Tobias and Lorch, Alice and others},
+  journal={Ophthalmology Retina},
+  volume={9},
+  number={3},
+  pages={224--231},
+  year={2025},
+  doi={10.1016/j.oret.2024.09.002},
+  abbr={Ophthalmol. Retina},
+  google_scholar_id={W7OEmFMy1HYC}
+}
+
+% ---------------------------------------------------------------- 2024
+
+@article{omar2024chatgpt,
+  title={ChatGPT for digital pathology research},
+  author={Omar, Mohamed and Ullanat, Varun and Loda, Massimo and Marchionni, Luigi and Umeton, Renato},
+  journal={The Lancet Digital Health},
+  volume={6},
+  number={8},
+  pages={e595--e600},
+  year={2024},
+  doi={10.1016/S2589-7500(24)00114-6},
+  abbr={Lancet Digit. Health},
+  google_scholar_id={Y0pCki6q_DkC}
+}
+
+@article{ghauri2024early,
+  title={Early Vitrectomy for Post-Injection Endophthalmitis: an IRIS Registry Analysis},
+  author={Ghauri, Sophia and Ross, Connor and Ullanat, Varun and Hu, Daniel and Gilbert, Joshua and Gong, Dan and Greenberg, Paul B and others},
+  journal={Investigative Ophthalmology \& Visual Science},
+  volume={65},
+  number={7},
+  pages={3826},
+  year={2024},
+  abbr={IOVS},
+  note={ARVO Annual Meeting abstract},
+  google_scholar_id={Tyk-4Ss8FVUC}
+}
+
+% ---------------------------------------------------------------- 2022
 
 @article{hari2022landscape,
   title={Landscape of epithelial--mesenchymal plasticity as an emergent property of coordinated teams in regulatory networks},
   author={Hari, Kishore and Ullanat, Varun and Balasubramanian, Archana and Gopalan, Aditi and Jolly, Mohit Kumar},
-  journal={Elife},
+  journal={eLife},
   volume={11},
   pages={e76535},
   year={2022},
-  publisher={eLife Sciences Publications Limited}
+  doi={10.7554/eLife.76535},
+  abbr={eLife},
+  google_scholar_id={2osOgNQ5qMEC}
 }
 
 @article{hari2022emergent,
@@ -48,48 +155,77 @@
   number={4},
   pages={81},
   year={2022},
-  publisher={Springer}
+  doi={10.1007/s12038-022-00310-6},
+  abbr={J. Biosci.},
+  google_scholar_id={qjMakFHDy7sC}
 }
 
-@article{omar2024chatgpt,
-  title={ChatGPT for digital pathology research},
-  author={Omar, Mohamed and Ullanat, Varun and Loda, Massimo and Marchionni, Luigi and Umeton, Renato},
-  journal={The Lancet Digital Health},
-  volume={6},
-  number={8},
-  pages={e595--e600},
-  year={2024},
-  publisher={Elsevier}
+@article{ullanat2022prism,
+  title={PrISM: precision for integrative structural models},
+  author={Ullanat, Varun and Kasukurthi, Nikhil and Viswanath, Shruthi},
+  journal={Bioinformatics},
+  volume={38},
+  number={15},
+  pages={3837--3839},
+  year={2022},
+  doi={10.1093/bioinformatics/btac400},
+  code={https://github.com/isblab/prism},
+  abbr={Bioinformatics},
+  selected={true},
+  google_scholar_id={UeHWp8X0CEIC}
 }
 
-@article{ross2024intravitreal,
-  title={Intravitreal Antibiotics versus Early Vitrectomy Plus Intravitreal Antibiotics for Postinjection Endophthalmitis: An IRIS (Intelligent Research in Sight Registry) Analysis},
-  author={Ross, Connor J and Ghauri, Sophia and Gilbert, Joshua B and Hu, Daniel and Ullanat, Varun and Gong, Dan and Greenberg, Paul B and Eliott, Dean and Elze, Tobias and Lorch, Alice and others},
-  journal={Ophthalmology Retina},
-  year={2024},
-  publisher={Elsevier}
+% ---------------------------------------------------------------- 2021
+
+@incollection{gupta2021applications,
+  title={Applications of Artificial Intelligence in Environmental Science},
+  author={Gupta, Praveen Kumar and Saxena, Apoorva and Dattaprakash, Brahmanand and Sheriff, Ryna Shireen and Chaudhari, Surabhi Hitendra and Ullanat, Varun and Chayapathy, V.},
+  booktitle={Artificial Intelligence (AI)},
+  pages={225--240},
+  year={2021},
+  publisher={CRC Press},
+  doi={10.1201/9781003005629-11},
+  abbr={Book chapter},
+  google_scholar_id={4TOpqqG69KYC}
 }
 
-@article{omar2024multiplex,
-  title={Multiplex Imaging Analysis in Pathology: a Comprehensive Review on Analytical Approaches and Digital Toolkits},
-  author={Omar, Mohamed and Fanelli, Giuseppe Nicolo and Socciarelli, Fabio and Ullanat, Varun and Puchala, Sreekar Reddy and Wen, James and Chowdhury, Alex and Valencia, Itzel and Scatena, Cristian and Marchionni, Luigi and others},
-  journal={arXiv preprint arXiv:2411.00948},
-  year={2024}
+@article{dsouza2021fungal,
+  title={Fungal biodegradation of low-density polyethylene using consortium of Aspergillus species under controlled conditions},
+  author={DSouza, Glen Cletus and Sheriff, Ryna Shireen and Ullanat, Varun and Shrikrishna, Aniruddh and Joshi, Anupama V. and Hiremath, Lingayya and Entoori, Keshamma},
+  journal={Heliyon},
+  volume={7},
+  number={5},
+  pages={e07008},
+  year={2021},
+  doi={10.1016/j.heliyon.2021.e07008},
+  abbr={Heliyon},
+  google_scholar_id={YOwf2qJgpHMC}
 }
 
-@article{majila2024deep,
-  title={A deep learning method for predicting interactions for intrinsically disordered regions of proteins},
-  author={Majila, Kartik and Ullanat, Varun and Viswanath, Shruthi},
-  journal={bioRxiv},
-  pages={2024--12},
-  year={2024},
-  publisher={Cold Spring Harbor Laboratory}
+@inproceedings{ullanat2021novel,
+  title={A Novel Residual 3-D Convolutional Network for Alzheimer's disease diagnosis based on raw MRI scans},
+  author={Ullanat, Varun and Balamurali, Vinay and Rao, Ananya},
+  booktitle={2020 IEEE-EMBS Conference on Biomedical Engineering and Sciences (IECBES)},
+  pages={82--87},
+  year={2021},
+  organization={IEEE},
+  doi={10.1109/IECBES48179.2021.9398800},
+  code={https://github.com/VarunUllanat/MRI-AD},
+  abbr={IECBES},
+  google_scholar_id={u5HHmVD_uO8C}
 }
 
-@article{ullanat2024learning,
-  title={Learning the language of protein-protein interactions with ESM-Multimer},
+% ---------------------------------------------------------------- 2020
+
+@inproceedings{ullanat2020variational,
+  title={Variational autoencoder as a generative tool to produce de-novo lead compounds for biological targets},
   author={Ullanat, Varun},
-  journal={https://drive.google.com/file/d/186U46Nz52Qugjs4-Iq4pfxf7H9CziCQI/view?usp=sharing},
-  pages={},
-  year={2025},
+  booktitle={2020 14th International Conference on Innovations in Information Technology (IIT)},
+  pages={102--107},
+  year={2020},
+  organization={IEEE},
+  doi={10.1109/IIT50501.2020.9299078},
+  code={https://github.com/VarunUllanat/Drug-VAE},
+  abbr={IIT},
+  google_scholar_id={d1gkVwhDpl0C}
 }

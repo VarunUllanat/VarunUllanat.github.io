@@ -1,7 +1,7 @@
 ---
 layout: page
 title: submenus
-nav: true
+nav: false
 nav_order: 2
 dropdown: true
 children:
@@ -10,7 +10,4 @@ children:
   - title: divider
   - title: repositories
     permalink: /repositories/
-  - title: divider
-  - title: cv
-    permalink: /cv/
 ---

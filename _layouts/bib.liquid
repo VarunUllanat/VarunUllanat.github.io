@@ -1,6 +1,6 @@
 ---
 ---
-<div class="row">
+<div class="row{% if entry.phd == 'true' %} phd-highlight{% endif %}">
   {% if site.enable_publication_thumbnails %}
     <div class="col col-sm-2 abbr">
       {%- if entry.abbr -%}
@@ -47,6 +47,9 @@
   <!-- Entry bib key -->
   <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
     <!-- Title -->
+    {% if entry.phd == 'true' %}
+      <div class="phd-tag"><i class="fa-solid fa-star"></i> PhD work &middot; first author</div>
+    {% endif %}
     <div class="title">{{ entry.title }}</div>
     <!-- Author -->
     <div class="author">
@@ -157,6 +160,7 @@
     {% else %}
       {% capture entrytype %}{% endcapture %}
     {% endif %}
+    {% assign entrymonth = '' %}
     {% if entry.month %}
       {% capture entrymonth %}{{ " " }}{{ entry.month | capitalize }}{% endcapture %}
     {% endif %}
@@ -263,7 +267,12 @@
       {% endif %}
 
       {% assign entry_has_google_scholar_badge = false %}
-      {% if entry.google_scholar_id %}
+      {% comment %} Citation counts come from _data/scholar.yml (bin/scholar_sync.py); hidden while 0. {% endcomment %}
+      {% assign scholar_count = 0 %}
+      {% if entry.google_scholar_id and site.data.scholar.papers %}
+        {% assign scholar_count = site.data.scholar.papers[entry.google_scholar_id] | default: 0 %}
+      {% endif %}
+      {% if scholar_count > 0 %}
         {% assign entry_has_google_scholar_badge = true %}
       {% endif %}
 
@@ -315,8 +324,8 @@
               role="button"
             >
               <img
-                src="https://img.shields.io/badge/scholar-{% google_scholar_citations site.scholar_userid entry.google_scholar_id %}-4285F4?logo=googlescholar&labelColor=beige"
-                alt="{% google_scholar_citations site.scholar_userid entry.google_scholar_id %} Google Scholar citations"
+                src="https://img.shields.io/badge/scholar-{{ scholar_count }}-4285F4?logo=googlescholar&labelColor=beige"
+                alt="{{ scholar_count }} Google Scholar citations"
               >
             </a>
           {% endif %}

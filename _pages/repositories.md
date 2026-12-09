@@ -2,8 +2,9 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: Github profile and projects I have contributed to 
-nav: false
+description: Code for my papers and other projects on GitHub.
+nav: true
+nav_order: 2
 ---
 
 {% if site.data.repositories.github_users %}

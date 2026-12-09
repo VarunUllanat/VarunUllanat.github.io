@@ -2,27 +2,63 @@
 layout: about
 title: about
 permalink: /
-subtitle: my homepage
+subtitle: PhD student · EECS · Massachusetts Institute of Technology
 
 profile:
   align: right
   image: head_shot.jpg
   image_circular: false # crops the image to make it circular
 
-
-news: false # includes a list of news items
-selected_papers: false # includes a list of papers marked as "selected={true}"
+news: true # includes a list of news items
+selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-Welcome!
+<div class="home-lede" markdown="1">
 
-I am a AI/ML Engineer at the Department of [Informatics & Analytics @ Dana-Farber Cancer Institute](https://informatics-analytics.dfci.harvard.edu), where I work on developing and deploying models to improve clinical research. Previously, I was a research assistant at MIT with [Bonnie Berger](https://people.csail.mit.edu/bab/) and at Harvard with [Marinka Zitnik](https://zitniklab.hms.harvard.edu). 
+I am a PhD student in Electrical Engineering & Computer Science at **MIT** (since Fall 2025), advised by [Bonnie Berger](https://labberger.github.io/). I build machine learning methods for **protein structure and protein–protein interactions**, with a recent focus on antibody–antigen complexes.
 
-I graduated with a B.Tech in Biotechnology from [RVCE](https://www.rvce.edu.in), India and a Masters in Biomedical Informatics from [Harvard Medical School](https://dbmi.hms.harvard.edu). 
+Before the PhD, I was an AI/ML Engineer in [Informatics & Analytics at Dana-Farber Cancer Institute](https://informatics-analytics.dfci.harvard.edu), where I built and deployed models for clinical research. I was also a research assistant in the [Berger lab](https://labberger.github.io/) at MIT, where I worked on the protein language model [MINT](https://github.com/VarunUllanat/mint), and with [Marinka Zitnik](https://zitniklab.hms.harvard.edu) at Harvard. I hold an M.S. in Biomedical Informatics from [Harvard Medical School](https://dbmi.hms.harvard.edu) and a B.Tech in Biotechnology from [RVCE](https://www.rvce.edu.in), India.
 
-I've spent 2 years as a volunteer at [Make A Difference](https://makeadiff.in), a non-profit organization in India dedicated to providing equitable outcomes for underprivileged children through education, mentorship, and support. 
+</div>
 
-In my free time I enjoy traveling, hiking, playing and watching soccer. 
+<ul class="research-areas">
+  <li>protein language models</li>
+  <li>antibody–antigen structure</li>
+  <li>protein–protein interactions</li>
+  <li>structure prediction &amp; ranking</li>
+  <li>biomedical AI</li>
+</ul>
 
-Please reach me at vullanat [at] hms [dot] harvard [dot] edu to chat or collaborate!
+<h2 class="featured-heading">PhD research <span class="featured-sub">first-author work since Fall 2025</span></h2>
+
+<div class="featured-work">
+  <div class="fw-meta">Preprint · bioRxiv · Nov 2026</div>
+  <div class="fw-title">Breadth over Depth: Predictor-Agnostic Consensus for Improved Antibody–Antigen Structure Prediction</div>
+  <div class="fw-authors"><em>Varun Ullanat</em>, Abhinav Gupta, Ruijiang Li, Pep Amengual-Rigo, Norbert Furtmann, Bryan Bryson, Bonnie Berger</div>
+  <div class="fw-summary">
+    Antibody–antigen structure prediction usually means sampling one co-folding model many times and keeping the output it is most confident in.
+    We take a few samples from each of <em>several</em> co-folders instead. <strong>AbPoolRank</strong> then picks the best pose from this mixed pool without using any model's own confidence scores: it scores how much poses agree with each other, how reproducible each model's poses are, and the geometry of the interface.
+    It also works with new predictors without retraining.
+  </div>
+  <div class="fw-stats">
+    <div><strong>58.0%</strong><span>medium-or-better Success@1 from a 15-structure, 5-predictor pool</span></div>
+    <div><strong>26–52%</strong><span>best single predictor, each sampled 100×</span></div>
+    <div><strong>3.3×</strong><span>less GPU time than 100× single-predictor sampling</span></div>
+  </div>
+  <div class="fw-links">
+    <a href="http://biorxiv.org/lookup/doi/10.64898/2026.11.17.767212">bioRxiv</a>
+    <a href="https://github.com/VarunUllanat/abpoolrank">code</a>
+    <a href="{{ '/publications/#ullanat2026breadth' | relative_url }}">abstract</a>
+  </div>
+</div>
+
+{% if site.data.scholar %}
+
+<p class="text-muted small">
+  {{ site.data.scholar.papers_count }} publications · {{ site.data.scholar.citations }} citations · h-index {{ site.data.scholar.h_index }}
+  (<a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Google Scholar</a>, synced {{ site.data.scholar.updated | date: '%b %Y' }})
+</p>
+{% endif %}
+
+Outside research, I spent two years volunteering with [Make A Difference](https://makeadiff.in), a non-profit in India that works toward equitable outcomes for underprivileged children through education, mentorship, and support. In my free time I like traveling, hiking, and playing and watching soccer.

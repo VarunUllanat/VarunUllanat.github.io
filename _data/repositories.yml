@@ -4,6 +4,8 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
-  - VarunUllanat/AC215_FlavorFusion
-  - Dana-Farber-AIOS/pathml
+  - VarunUllanat/abpoolrank
+  - VarunUllanat/mint
+  - isblab/disobind
   - isblab/prism
+  - Dana-Farber-AIOS/pathml
