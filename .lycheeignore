@@ -1,0 +1,7 @@
+# Sites that reject automated link checkers (403 / connection refused) but work in browsers
+^https?://(www\.)?biorxiv\.org/
+^https://doi\.org/10\.1101/
+^https://doi\.org/10\.64898/
+^https://dbmi\.hms\.harvard\.edu
+^https://www\.rvce\.edu\.in
+^https://informatics-analytics\.dfci\.harvard\.edu

@@ -35,10 +35,7 @@
       "startDate": "2023-05-01",
       "endDate": "",
       "summary": "Led enhancements in PathML and implemented AI pipelines for EHR analysis.",
-      "highlights": [
-        "Improved PathML software with 20,000 lines of code.",
-        "Achieved 90% accuracy in extracting cancer-related data."
-      ]
+      "highlights": ["Improved PathML software with 20,000 lines of code.", "Achieved 90% accuracy in extracting cancer-related data."]
     }
   ],
   "education": [
@@ -152,39 +149,28 @@
       "startDate": "2023-09-01",
       "endDate": "2023-12-01",
       "description": "Fine-tuned a pretrained LLM for multi-document summarization tasks using restaurant reviews.",
-      "highlights": [
-        "Built an interactive application using React and FastAPI.",
-        "Evaluated model performance using common NLP metrics."
-      ]
+      "highlights": ["Built an interactive application using React and FastAPI.", "Evaluated model performance using common NLP metrics."]
     },
     {
       "name": "Transcriptomic Analysis of Alzheimer’s Patients",
       "startDate": "2020-05-01",
       "endDate": "2020-05-31",
       "description": "Analyzed microarray data to compare symptomatic and asymptomatic Alzheimer’s patients.",
-      "highlights": [
-        "Used gene expression techniques like DGE and ORA.",
-        "Generated insights on brain region-specific transcriptomic differences."
-      ]
+      "highlights": ["Used gene expression techniques like DGE and ORA.", "Generated insights on brain region-specific transcriptomic differences."]
     },
     {
       "name": "Precision for Integrative Structural Models (PrISM)",
       "startDate": "2021-09-01",
       "endDate": "2022-06-01",
       "description": "Developed a Python-based integrative protein structure analysis package.",
-      "highlights": [
-        "Integrated classical machine learning techniques.",
-        "Package was added to PDB-dev."
-      ]
+      "highlights": ["Integrated classical machine learning techniques.", "Package was added to PDB-dev."]
     },
     {
       "name": "Regulatory Network Analysis in Cancer",
       "startDate": "2020-10-01",
       "endDate": "2021-09-01",
       "description": "Performed computational analysis of regulatory networks implicated in epithelial-mesenchymal plasticity of cancer.",
-      "highlights": [
-        "Contributed to the theory of regulatory node 'teams' constraining cancer phenotypic outcomes."
-      ]
+      "highlights": ["Contributed to the theory of regulatory node 'teams' constraining cancer phenotypic outcomes."]
     }
   ]
 }

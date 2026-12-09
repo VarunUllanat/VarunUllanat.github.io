@@ -4,7 +4,7 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Varun
-middle_name: 
+middle_name:
 last_name: Ullanat
 email: varunull@mit.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
@@ -80,7 +80,7 @@ flickr_id: # your flickr id
 github_username: VarunUllanat
 gitlab_username: # your GitLab user name
 ieee_id: # your ieeexplore.ieee.org/author/id
-inspirehep_id: 
+inspirehep_id:
 instagram_id: # your instagram id
 kaggle_id: # your kaggle id
 keybase_username: # your keybase user name

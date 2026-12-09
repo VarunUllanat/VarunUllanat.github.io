@@ -49,7 +49,7 @@ Before the PhD, I was an AI/ML Engineer in [Informatics & Analytics at Dana-Farb
   <div class="fw-links">
     <a href="http://biorxiv.org/lookup/doi/10.64898/2026.11.17.767212">bioRxiv</a>
     <a href="https://github.com/VarunUllanat/abpoolrank">code</a>
-    <a href="{{ '/publications/#ullanat2026breadth' | relative_url }}">abstract</a>
+    <a href="https://varunullanat.github.io/publications/#ullanat2026breadth">abstract</a>
   </div>
 </div>
 
@@ -57,7 +57,7 @@ Before the PhD, I was an AI/ML Engineer in [Informatics & Analytics at Dana-Farb
 
 <p class="text-muted small">
   {{ site.data.scholar.papers_count }} publications · {{ site.data.scholar.citations }} citations · h-index {{ site.data.scholar.h_index }}
-  (<a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Google Scholar</a>, synced {{ site.data.scholar.updated | date: '%b %Y' }})
+  (<a href="https://scholar.google.com/citations?user=SD_rCY8AAAAJ">Google Scholar</a>, synced {{ site.data.scholar.updated | date: '%b %Y' }})
 </p>
 {% endif %}
 
